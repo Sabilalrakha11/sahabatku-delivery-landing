@@ -1146,8 +1146,32 @@
             }
         }
 
-        // Jalankan saat halaman selesai dimuat
-        document.addEventListener('DOMContentLoaded', initRealtimeRatings);
+        // Jalankan saat halaman selesai dimuat + tangkap deep-link dari aplikasi Customer
+        document.addEventListener('DOMContentLoaded', () => {
+            initRealtimeRatings();
+
+            const params = new URLSearchParams(window.location.search);
+            if (params.get('rate') === '1') {
+                const starsParam = Math.min(5, Math.max(1, parseInt(params.get('stars') || '5', 10) || 5));
+                const nameParam = (params.get('name') || '').trim();
+
+                setTimeout(() => {
+                    document.getElementById('unduh')?.scrollIntoView({ behavior: 'smooth' });
+                    if (localStorage.getItem('sahabatku_has_rated') !== 'true') {
+                        openRatingModal();
+                        selectStar(starsParam);
+                        const nameInput = document.getElementById('ratingName');
+                        if (nameInput && nameParam) {
+                            nameInput.value = nameParam;
+                        }
+                    } else {
+                        showRatingAlert('Kamu sudah pernah memberi rating di perangkat ini. Terima kasih!');
+                    }
+                    // Bersihkan parameter URL agar tampilan alamat tetap rapi
+                    window.history.replaceState({}, document.title, window.location.pathname + '#unduh');
+                }, 400);
+            }
+        });
     </script>
 </body>
 </html>
