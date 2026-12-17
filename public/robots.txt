@@ -1,2 +1,4 @@
 User-agent: *
-Disallow:
+Allow: /
+
+Sitemap: https://sahabatku-delivery-web.firebaseapp.com/sitemap.xml

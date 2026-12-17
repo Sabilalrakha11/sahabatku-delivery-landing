@@ -6,6 +6,8 @@
     <meta name="description" content="Sahabatku Delivery — Satu Aplikasi, Segala Solusi Pengiriman Anda. Antar jemput penumpang, kirim barang, pesan makanan, semua dalam satu genggaman.">
     <meta name="keywords" content="sahabatku delivery, ojek online, ride hailing, pengiriman barang, pesan makanan, mitra driver">
     <meta name="author" content="Sahabatku Delivery">
+    <meta name="google-site-verification" content="qKSeBkQpdxgdsd6_SAhybCFjdZx56GLMuI3fpM57SnY" />
+    <link rel="canonical" href="https://sahabatku-delivery-web.firebaseapp.com/" />
     <title>Sahabatku Delivery — Satu Aplikasi, Segala Solusi Pengiriman Anda</title>
     <link rel="icon" type="image/png" href="{{ asset('images/sahabatku.png') }}">
     <!-- Tailwind CSS CDN -->
