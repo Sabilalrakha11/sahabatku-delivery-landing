@@ -1,0 +1,81 @@
+name: Auto Deploy Landing Page ke Firebase Hosting
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup PHP 8.3
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, xml, pdo, pdo_sqlite
+          coverage: none
+
+      - name: Install Composer dependencies
+        run: composer install --no-dev --no-interaction --prefer-dist --optimize-autoloader
+
+      - name: Siapkan environment sementara untuk render Blade
+        run: |
+          cp .env.example .env
+          php artisan key:generate --force
+          mkdir -p database
+          touch database/database.sqlite
+          echo "" >> .env
+          echo "APP_ENV=production" >> .env
+          echo "APP_DEBUG=false" >> .env
+          echo "APP_URL=http://127.0.0.1:8000" >> .env
+          echo "SESSION_DRIVER=array" >> .env
+          echo "CACHE_STORE=array" >> .env
+          echo "CACHE_DRIVER=array" >> .env
+
+      - name: Export halaman Blade ke HTML statis (dist/)
+        run: |
+          rm -rf dist
+          mkdir -p dist
+          cp -r public/. dist/
+          rm -f dist/index.php dist/.htaccess dist/hot
+
+          php artisan serve --host=127.0.0.1 --port=8000 > /tmp/serve.log 2>&1 &
+          SERVER_PID=$!
+
+          for i in $(seq 1 30); do
+            if curl -sf http://127.0.0.1:8000 > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+
+          render_page() {
+            local route="$1"
+            local output="$2"
+            curl -sf "http://127.0.0.1:8000${route}" \
+              | sed -e 's|http://127\.0\.0\.1:8000/|/|g' -e 's|http://127\.0\.0\.1:8000|/|g' \
+              > "dist/${output}"
+            echo "Berhasil export: ${route} -> dist/${output}"
+          }
+
+          render_page "/" "index.html"
+          render_page "/media" "media.html"
+          render_page "/privacy" "privacy.html"
+          render_page "/terms" "terms.html"
+
+          kill $SERVER_PID || true
+
+      - name: Deploy khusus ke target landing (sahabatku-delivery-web)
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          repoToken: ${{ secrets.GITHUB_TOKEN }}
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          channelId: live
+          projectId: sahabatku-delivery
+          target: landing

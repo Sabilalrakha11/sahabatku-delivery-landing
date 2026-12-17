@@ -604,7 +604,7 @@
                 </div>
                 {{-- Kolom 4: Hubungi Kami --}}
                 <div>
-                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-5">Hubungi Kami</h4>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-5">Hubungin Kami</h4>
                     <ul class="space-y-3">
                         <li class="flex items-start gap-3">
                             <i class="fa-solid fa-location-dot text-blue-400 text-sm mt-0.5"></i>
