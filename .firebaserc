@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "sahabatku-delivery"
+  },
+  "targets": {
+    "sahabatku-delivery": {
+      "hosting": {
+        "landing": [
+          "sahabatku-delivery-web"
+        ]
+      }
+    }
+  }
+}
