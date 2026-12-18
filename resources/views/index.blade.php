@@ -9,29 +9,31 @@
     <meta name="google-site-verification" content="qKSeBkQpdxgdsd6_SAhybCFjdZx56GLMuI3fpM57SnY" />
     <link rel="canonical" href="https://sahabatku-delivery-web.firebaseapp.com/" />
     <title>Sahabatku Delivery — Satu Aplikasi, Segala Solusi Pengiriman Anda</title>
-    <link rel="icon" type="image/png" href="{{ asset('images/sahabatku.png') }}">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
-                    },
-                }
-            }
-        }
+
+    <!-- Favicon standar Google Search -->
+    <link rel="icon" type="image/png" sizes="48x48" href="{{ asset('images/sahabatku.png') }}">
+    <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('images/sahabatku.png') }}">
+    <link rel="shortcut icon" href="{{ asset('images/sahabatku.png') }}">
+    <link rel="apple-touch-icon" href="{{ asset('images/sahabatku.png') }}">
+
+    <!-- Open Graph (Nama Situs & Preview Link WA/IG) -->
+    <meta property="og:site_name" content="Sahabatku Delivery">
+    <meta property="og:title" content="Sahabatku Delivery — Satu Aplikasi, Segala Solusi Pengiriman Anda">
+    <meta property="og:description" content="Antar jemput penumpang, kirim barang, pesan makanan di Jatibarang & Indramayu, semua dalam satu genggaman.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sahabatku-delivery-web.firebaseapp.com/">
+    <meta property="og:image" content="https://sahabatku-delivery-web.firebaseapp.com/images/sahabatku.png">
+
+    <!-- Structured Data Google Site Name -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Sahabatku Delivery",
+      "alternateName": ["Sahabatku", "Sahabatku Delivery Indramayu"],
+      "url": "https://sahabatku-delivery-web.firebaseapp.com/"
+    }
     </script>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Firebase SDK (Compat CDN untuk Firestore Real-Time Rating) -->
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
     <style>
         * { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
         /* Smooth reveal animations */
