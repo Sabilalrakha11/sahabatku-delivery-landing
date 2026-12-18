@@ -597,16 +597,16 @@
                     </p>
                     {{-- Social Media --}}
                     <div class="flex items-center gap-3">
-                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="Facebook">
+                        <a href="https://www.facebook.com/sahabatkudelivery?locale=id_ID" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="Facebook">
                             <i class="fa-brands fa-facebook-f text-gray-400 hover:text-white text-sm"></i>
                         </a>
-                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="Instagram">
+                        <a href="https://www.instagram.com/p/Dc12qQHEi3B/?img_index=1" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="Instagram">
                             <i class="fa-brands fa-instagram text-gray-400 hover:text-white text-sm"></i>
                         </a>
-                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="Twitter / X">
-                            <i class="fa-brands fa-x-twitter text-gray-400 hover:text-white text-sm"></i>
+                        <a href="https://www.threads.com/@sahabatkudelivery" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="Threads">
+                            <i class="fa-brands fa-threads text-gray-400 hover:text-white text-sm"></i>
                         </a>
-                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="TikTok">
+                        <a href="https://www.tiktok.com/@sahabatkudelivery" target="_blank" rel="noopener noreferrer" class="w-10 h-10 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition-all duration-300 hover:-translate-y-0.5" aria-label="TikTok">
                             <i class="fa-brands fa-tiktok text-gray-400 hover:text-white text-sm"></i>
                         </a>
                     </div>
@@ -632,7 +632,7 @@
                 </div>
                 {{-- Kolom 4: Hubungi Kami --}}
                 <div>
-                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-5">Hubungin Kami</h4>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-5">Hubungi Kami</h4>
                     <ul class="space-y-3">
                         <li class="flex items-start gap-3">
                             <i class="fa-solid fa-location-dot text-blue-400 text-sm mt-0.5"></i>
