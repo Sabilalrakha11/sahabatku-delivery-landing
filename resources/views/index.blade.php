@@ -25,6 +25,7 @@
     <meta property="og:image" content="https://sahabatku-delivery-web.firebaseapp.com/images/sahabatku.png">
 
     <!-- Structured Data Google Site Name -->
+    @verbatim
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -34,6 +35,7 @@
       "url": "https://sahabatku-delivery-web.firebaseapp.com/"
     }
     </script>
+    @endverbatim
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
