@@ -12,7 +12,7 @@
 
     <!-- Favicon standar Google Search -->
     <link rel="icon" type="image/png" sizes="48x48" href="{{ asset('images/sahabatku.png') }}">
-    <link rel="icon" type="image/png" sizes="192x192" href="{{ asset('images/sahabatku.png') }}">
+    <link rel="icon" type="image/png" sizes="300x300" href="{{ asset('images/sahabatku.png') }}">
     <link rel="shortcut icon" href="{{ asset('images/sahabatku.png') }}">
     <link rel="apple-touch-icon" href="{{ asset('images/sahabatku.png') }}">
 
